@@ -1,5 +1,5 @@
 export class DateUtils {
-  static isSameDate(){ 
-    console.log('isSameDate');
+  static isSameDate() {
+    console.log("isSameDate");
   }
 }

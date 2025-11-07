@@ -1,0 +1,20 @@
+{
+  "name": "typescript-learning",
+  "version": "1.0.0",
+  "description": "TypeScript入门学习项目",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/lodash": "^4.17.20",
+    "axios": "^1.13.2",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
